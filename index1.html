@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Table Example</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-family: Arial, sans-serif;
+        }
+        caption {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        tfoot {
+            background-color: blanchedalmond;
+            color: blanchedalmond;
+            font-size: large;
+        }
+        body {
+            font-family: 'Khmer OS Siemreap', sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #0066cc;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        body {
+            font-family: 'Khmer OS Siemreap', Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        ody {
+            font-family: 'Khmer OS Siemreap', Arial, sans-serif;
+            margin: 30px;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        /* តុបតែងរូបភាព Anime */
+        .anime-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%; /* ធ្វើឱ្យរូបភាពមូលស្អាត */
+            border: 4px solid #4CAF50;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        /* ធ្វើឱ្យរូបភាពមានចលនារស់រវើកពេលយកកណ្តុរប៉ះ */
+        .anime-img:hover {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        #searchInput {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+            outline: none;
+        }
+        #searchInput:focus {
+            border-color: #4CAF50;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        th, td {
+            padding: 14px 16px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+            transition: all 0.2s ease-in-out;
+        }
+        th {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+        }
+        tr:hover td {
+            background-color: #f1f8e9;
+            color: #1b5e20;
+            transform: scale(1.005);
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>Table Data Summary / Title Banner</caption>
+        <thead>
+            <tr>
+                <th>Header Cell</th>
+                <th>Header Cell</th>
+                <th>Header Cell</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Standard Data Cell</td>
+                <td>Standard Data Cell</td>
+                <td>Standard Data Cell</td>
+            </tr>
+            <tr>
+                <td>Standard Data Cell</td>
+                <td>Standard Data Cell</td>
+                <td>Standard Data Cell</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>Using a Full URL File Path</h2>
+    <h1>សួស្តី! នេះជាកូដ HTML</h1>
+    <p>កន្លែងនេះសម្រាប់បង្ហាញអត្ថបទ</p>
+    
+    <button id="myButton" onclick="sayHello()">ចុចទីនេះ</button>
+
+    <!-- ដាក់ JavaScript នៅទីនេះ (ខាងក្នុងស្លាក <script>) -->
+    <script>
+        function sayHello() {
+            alert("អបអរសាទរ! JavaScript របស់អ្នកដំណើរការហើយ!");
+        }
+    </script>
+    h2>បញ្ជីទិន្នន័យពី Database</h2>
+
+    <!-- តារាង HTML ដែលមាន tbody សម្រាប់ទម្លាក់ទិន្នន័យចូល -->
+    <table>
+        <thead>
+            <tr>
+                <th>លរ (ID)</th>
+                <th>ឈ្មោះ (Name)</th>
+                <th>អ៊ីមែល (Email)</th>
+                <th>តួនាទី (Role)</th>
+            </tr>
+        </thead>
+        <tbody id="table-data">
+            <!-- ទិន្នន័យពី JavaScript នឹងត្រូវទម្លាក់មកទីនេះ -->
+        </tbody>
+    </table>
+
+    <script>
+        // ជំនួសទិន្នន័យនេះដោយទិន្នន័យដែលបានមកពី Database (ឧទាហរណ៍៖ ទម្រង់ JSON)
+        const databaseData = [
+            { id: 1, name: "សុខា", email: "sokha@example.com", role: "Admin" },
+            { id: 2, name: "ម៉ាលី", email: "maly@example.com", role: "User" },
+            { id: 3, name: "វណ្ណៈ", email: "vannak@example.com", role: "Editor" }
+        ];
+
+        // ហ្វឺនហ្វឺន (Function) សម្រាប់ទម្លាក់ទិន្នន័យចូលក្នុង Table
+        function loadTableData(data) {
+            const tableBody = document.getElementById("table-data");
+            tableBody.innerHTML = ""; // លុបទិន្នន័យចាស់សិន (បើមាន)
+
+            data.forEach(item => {
+                // បង្កើតកោសិកាទិន្នន័យ (Row) សម្រាប់ item នីមួយៗ
+                const row = document.createElement("tr");
+                
+                row.innerHTML = `
+                    <td>${item.id}</td>
+                    <td>${item.name}</td>
+                    <td>${item.email}</td>
+                    <td>${item.role}</td>
+                `;
+                
+                // បញ្ចូល row ទៅក្នុង tbody
+                tableBody.appendChild(row);
+            });
+        }
+
+        // ហៅប្រើប្រាស់ Function នៅពេលទំព័រផ្ទុកចប់
+        window.onload = function() {
+            loadTableData(databaseData);
+        };
+    </script>
+    <div class="container">
+        <!-- ដាក់រូបភាព Anime នៅទីនេះ (អ្នកអាចដូរតំណភ្ជាប់ URL តាមចិត្តចង់) -->
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=500&auto=format&fit=crop&q=60" alt="Anime Character" class="anime-img">
+
+        <h2>បញ្ជីទិន្នន័យ (មានរូបភាព Anime)</h2>
+        
+        <!-- ប្រអប់ស្វែងរក -->
+        <input type="text" id="searchInput" placeholder="ស្វែងរកឈ្មោះ, អ៊ីមែល ឬតួនាទី..." onkeyup="searchTable()">
+
+        <!-- តារាង HTML -->
+        <table>
+            <thead>
+                <tr>
+                    <th>លរ (ID)</th>
+                    <th>ឈ្មោះ (Name)</th>
+                    <th>អ៊ីមែល (Email)</th>
+                    <th>តួនាទី (Role)</th>
+                </tr>
+            </thead>
+            <tbody id="table-data">
+                <!-- ទិន្នន័យទម្លាក់ដោយ JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        const databaseData = [
+            { id: 1, name: "សុខា", email: "sokha@example.com", role: "Admin" },
+            { id: 2, name: "ម៉ាលី", email: "maly@example.com", role: "User" },
+            { id: 3, name: "វណ្ណៈ", email: "vannak@example.com", role: "Editor" },
+            { id: 4, name: "តារា", email: "dara@example.com", role: "User" },
+            { id: 5, name: "កាកា", email: "kaka@example.com", role: "Manager" }
+        ];
+
+        function loadTableData(data) {
+            const tableBody = document.getElementById("table-data");
+            tableBody.innerHTML = ""; 
+
+            if(data.length === 0) {
+                tableBody.innerHTML = `<tr><td colspan="4" style="text-align: center; color: #888;">រកមិនឃើញទិន្នន័យទេ</td></tr>`;
+                return;
+            }
+
+            data.forEach(item => {
+                const row = document.createElement("tr");
+                row.innerHTML = `
+                    <td>${item.id}</td>
+                    <td>${item.name}</td>
+                    <td>${item.email}</td>
+                    <td>${item.role}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        function searchTable() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const filteredData = databaseData.filter(item => {
+                return item.name.toLowerCase().includes(input) || 
+                       item.email.toLowerCase().includes(input) || 
+                       item.role.toLowerCase().includes(input);
+            });
+            loadTableData(filteredData);
+        }
+
+        window.onload = function() {
+            loadTableData(databaseData);
+        };
+    </script>
+    <div class="container">
+        <!-- រូបភាព Anime (អ្នកអាចដូរតំណភ្ជាប់ URL រូបភាពតាមចិត្តចង់) -->
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=500&auto=format&fit=crop&q=60" alt="Anime Character" class="anime-img">
+
+        <h2>បញ្ជីទិន្នន័យ (មានប្រអប់ស្វែងរក)</h2>
+        
+        <!-- ប្រអប់ស្វែងរក -->
+        <input type="text" id="searchInput" placeholder="ស្វែងរកឈ្មោះ, អ៊ីមែល ឬតួនាទី..." onkeyup="searchTable()">
+
+        <!-- តារាង HTML -->
+        <table>
+            <thead>
+                <tr>
+                    <th>លរ (ID)</th>
+                    <th>ឈ្មោះ (Name)</th>
+                    <th>អ៊ីមែល (Email)</th>
+                    <th>តួនាទី (Role)</th>
+                </tr>
+            </thead>
+            <tbody id="table-data">
+                <!-- ទិន្នន័យទម្លាក់ដោយ JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        // ទិន្នន័យគំរូពី Database
+        const databaseData = [
+            { id: 1, name: "សុខា", email: "sokha@example.com", role: "Admin" },
+            { id: 2, name: "ម៉ាលី", email: "maly@example.com", role: "User" },
+            { id: 3, name: "វណ្ណៈ", email: "vannak@example.com", role: "Editor" },
+            { id: 4, name: "តារា", email: "dara@example.com", role: "User" },
+            { id: 5, name: "កាកា", email: "kaka@example.com", role: "Manager" }
+        ];
+
+        // មុខងារបង្ហាញទិន្នន័យចូលក្នុង Table
+        function loadTableData(data) {
+            const tableBody = document.getElementById("table-data");
+            tableBody.innerHTML = ""; 
+
+            if(data.length === 0) {
+                tableBody.innerHTML = `<tr><td colspan="4" style="text-align: center; color: #888;">រកមិនឃើញទិន្នន័យទេ</td></tr>`;
+                return;
+            }
+
+            data.forEach(item => {
+                const row = document.createElement("tr");
+                row.innerHTML = `
+                    <td>${item.id}</td>
+                    <td>${item.name}</td>
+                    <td>${item.email}</td>
+                    <td>${item.role}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        // មុខងារស្វែងរកស្វាហាប់
+        function searchTable() {
+            const input = document.getElementById("searchInput").value.toLowerCase();
+            const filteredData = databaseData.filter(item => {
+                return item.name.toLowerCase().includes(input) || 
+                       item.email.toLowerCase().includes(input) || 
+                       item.role.toLowerCase().includes(input);
+            });
+            loadTableData(filteredData);
+        }
+
+        // ដំណើរការដំបូងពេលបើកទំព័រ
+        window.onload = function() {
+            loadTableData(databaseData);
+        };
+    </script>
+<hr>
+
+</body>
+</html>
