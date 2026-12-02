@@ -294,27 +294,23 @@
       </article>
 
       <section id="contact-section">
-        <h2><i class="fa-solid fa-paper-plane"></i> Quick Fund Transfer</h2>
+        <h2><i class="fa-solid fa-address-book"></i> Contact Details</h2>
         <form action="#" method="POST">
-          <label>
-            Source Account
-            <select required>
-              <option value="">Select Account (e.g., Savings - 000123456)</option>
-              <option value="savings">Primary Savings Account ($1,250.00)</option>
-              <option value="current">Current Business Account ($4,890.00)</option>
-            </select>
-          </label>
-          <label>
-            Recipient Mobile / Account Number
-            <input type="text" placeholder="Enter recipient account or phone number" required>
-          </label>
-          <label>
-            Transfer Amount ($ USD)
-            <input type="number" placeholder="0.00" min="1" step="0.01" required>
-          </label>
-          <button type="submit">
-            <i class="fa-solid fa-lock"></i> Transfer Securely
-          </button>
+            <label>
+              Full Name
+              <input type="text" placeholder="Enter your full name" required>
+            </label>
+            <label>
+              Address
+              <input type="text" placeholder="Enter your street address" required>
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" placeholder="Enter your phone number" required>
+            </label>
+            <button type="submit">
+              <i class="fa-solid fa-check"></i> Save Details
+            </button>
         </form>
       </section>
     </main>
